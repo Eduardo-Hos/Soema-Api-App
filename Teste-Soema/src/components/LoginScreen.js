@@ -37,12 +37,8 @@ const handleLogin = async () => {
     return;
   }
 
-  console.log("Enviando:", { email, senha });
-  console.log("Status:", response.status);
-
-
   try {
-    const response = await fetch('http://http://localhost:3300//login', {
+    const response = await fetch('http://localhost:9090/login', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -51,7 +47,6 @@ const handleLogin = async () => {
     });
 
     console.log('Status da resposta:', response.status);
-    console.log('Resposta não OK:', await response.text());
 
     if (response.ok) {
       const usuario = await response.json();
@@ -69,6 +64,7 @@ const handleLogin = async () => {
     Alert.alert('Erro de conexão com o servidor');
   }
 };
+
 
 
   return (

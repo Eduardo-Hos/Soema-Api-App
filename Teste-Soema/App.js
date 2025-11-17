@@ -6,6 +6,7 @@
  import PulseiraScreen from './src/components/PulseiraScreen';
  import InfoScreen from './src/components/InfoScreen';
  import NoteScreen from './src/components/NoteScreen';
+  import CadastroScreen from './src/components/CadastroScreen';
  
  
  const Stack = createStackNavigator();
@@ -19,6 +20,7 @@
          <Stack.Screen name="Pulseira" component={PulseiraScreen} />
          <Stack.Screen name="Info" component={InfoScreen} />
          <Stack.Screen name="Note" component={NoteScreen} />
+         <Stack.Screen name="Cadastro" component={CadastroScreen} />
        </Stack.Navigator>
      </NavigationContainer>
    );

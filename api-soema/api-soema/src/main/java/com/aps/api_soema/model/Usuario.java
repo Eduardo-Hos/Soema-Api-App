@@ -41,7 +41,5 @@ public class Usuario {
     public Byte getId_tipo() { return id_tipo; }
     public void setId_tipo(Byte id_tipo) { this.id_tipo = id_tipo; }
 
-    // ✅ Métodos alternativos para compatibilidade
-    public Byte getIdtipo() { return id_tipo; }
-    public void setIdtipo(Byte id_tipo) { this.id_tipo = id_tipo; }
+  
 }
